@@ -11,6 +11,9 @@ class Student(db.Model):
     id=db.Column(db.Integer,primary_key=True,autoincrement=True)
     name=db.Column(db.String(90))
     age=db.Column(db.Integer)
+@app.route('/',methods=['GET'])
+def home():
+    return "{home}"
 @app.route('/students1',methods=['POST'])
 def create_student():
     data=request.get_json()
